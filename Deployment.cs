@@ -1,0 +1,1 @@
+namespace AzureOpsHub.Models; public class Deployment { public string Environment {get;set;}="Dev"; public DateTime DeployedAt {get;set;}=DateTime.UtcNow; }

@@ -1,0 +1,1 @@
+using Microsoft.AspNetCore.Mvc; [ApiController][Route("api/releases")] public class ReleaseController:ControllerBase { [HttpGet] public IActionResult Get()=>Ok(new{Version="1.0.0"}); }

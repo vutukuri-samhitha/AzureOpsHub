@@ -1,0 +1,1 @@
+namespace AzureOpsHub.Services; public class DeploymentService { public string Deploy(string env)=>$"Deployed to {env}"; }

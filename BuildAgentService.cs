@@ -1,0 +1,1 @@
+namespace AzureOpsHub.Services; public class BuildAgentService { public bool RunBuild()=>true; }

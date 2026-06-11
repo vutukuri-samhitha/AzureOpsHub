@@ -1,0 +1,1 @@
+namespace AzureOpsHub.Services; public class PipelineService { private readonly List<string> p=new(); public IEnumerable<string> GetAll()=>p; public void Add(string n)=>p.Add(n);}

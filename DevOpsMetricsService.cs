@@ -1,0 +1,1 @@
+namespace AzureOpsHub.Services; public class DevOpsMetricsService { public int Builds=>10; public int Releases=>5; }

@@ -1,0 +1,1 @@
+using Microsoft.AspNetCore.Mvc; using AzureOpsHub.Services; [ApiController][Route("api/pipelines")] public class PipelineController:ControllerBase { private readonly PipelineService s; public PipelineController(PipelineService s1){s=s1;} [HttpGet] public IActionResult Get()=>Ok(s.GetAll()); }

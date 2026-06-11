@@ -1,0 +1,1 @@
+namespace AzureOpsHub.Models; public class Pipeline { public string Name {get;set;}=""; public string Status {get;set;}="Created"; }
